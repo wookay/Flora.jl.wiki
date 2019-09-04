@@ -15,4 +15,6 @@ pullback
 chain rule
 
 polynomial
+function
+operator
 ```
