@@ -25,12 +25,17 @@ function
 operator
 
 geometry
+  - Riemannian geometry
+  - differential geometry
+    - discrete differential geometry
 orthogonal
 diagonal
 
 basis
   - basis vectors
 coefficients
+
+tangent space
 
 lattice
 
