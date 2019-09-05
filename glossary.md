@@ -4,17 +4,40 @@ hessian
 hermitian
 
 adjoint
+adjugate
 transpose
   - conjugate transpose
 inverse
+determinant
 
 derivative
 differential
 partial
+  - poset (partially ordered set)
 pullback
 chain rule
 
 polynomial
+  - monic
+  - univariate
+  - multivariate
 function
 operator
+
+geometry
+orthogonal
+diagonal
+
+basis
+  - basis vectors
+coefficients
+
+lattice
+
+tensor
+
+dual
+
+fourier
+chebyshev
 ```
