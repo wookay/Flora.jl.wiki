@@ -46,3 +46,7 @@ dual
 fourier
 chebyshev
 ```
+
+
+* Branches of Mathematics
+  https://www.vedantu.com/maths/branches-of-mathematics
