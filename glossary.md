@@ -2,6 +2,7 @@
 jacobian
 hessian
 hermitian
+cholesky
 
 adjoint
 adjugate
@@ -45,6 +46,9 @@ dual
 
 fourier
 chebyshev
+legendre
+hermite
+orthonormal polynomials
 
 Quantum mechanics
 hamiltonian
