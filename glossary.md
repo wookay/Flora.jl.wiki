@@ -45,6 +45,9 @@ dual
 
 fourier
 chebyshev
+
+Quantum mechanics
+hamiltonian
 ```
 
 
