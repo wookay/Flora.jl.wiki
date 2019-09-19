@@ -41,6 +41,7 @@ tangent space
 lattice
 
 tensor
+Ricci calculus
 
 dual
 
